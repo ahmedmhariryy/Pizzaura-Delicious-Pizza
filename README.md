@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./screenshots/pizzaura-banner.png" alt="Pizzaura - Pizza Ordering Website" width="100%">
-</p>
+
 
 <h1 align="center">🍕 Pizzaura</h1>
 
@@ -21,7 +19,7 @@ Users can explore pizzas, customize their order, manage cart items, and complete
 ## 🌐 Live Demo
 
 🚀 **Live Website:**  
-https://pizzaura.netlify.app/
+(https://pizzaura-delicious-pizza.vercel.app/)
 
 🐙 **GitHub Repository:**  
 https://github.com/Azeem-Toretto-1/Pizzaura
@@ -197,28 +195,6 @@ Some features I may explore in future versions:
 
 ---
 
-👨‍💻 About Me
-
-Azeem Toretto
-
-Frontend Developer focused on building modern, responsive and interactive web experiences.
-
-I enjoy turning ideas into polished frontend projects while continuously improving my JavaScript, UI/UX and problem-solving skills.
-
----
-
-## 🤝 Connect With Me
-
-- [LinkedIn] (https://www.linkedin.com/in/azeem-toretto)
-
-- [Instagram] (https://www.instagram.com/azeem_dev)
-
-- [YouTube] (https://www.youtube.com/@Azeem-Dev-51)
-
-- [GitHub] (https://github.com/Azeem-Toretto-1)
-
----
-
 ⭐ Support
 
 If you found PizzaHub interesting or useful, consider giving the repository a ⭐.
@@ -231,4 +207,4 @@ It helps support my work and motivates me to keep building and learning.
 
 This project was created for learning and portfolio purposes.
 
-© 2026 Azeem Toretto
+© 2026 ahmedatttef 💌
