@@ -1,6 +1,6 @@
 
 
-<h1 align="center">🍕 Pizzaura</h1>
+<h1 align="center">🍕 Pizzaura-Delicious-Pizza</h1>
 
 <p align="center">
   A modern, responsive and interactive pizza ordering experience built with HTML, CSS & JavaScript.
@@ -22,7 +22,7 @@ Users can explore pizzas, customize their order, manage cart items, and complete
 (https://pizzaura-delicious-pizza.vercel.app/)
 
 🐙 **GitHub Repository:**  
-https://github.com/Azeem-Toretto-1/Pizzaura
+(https://github.com/ahmedmhariryy/Pizzaura-Delicious-Pizza)
 
 ---
 
